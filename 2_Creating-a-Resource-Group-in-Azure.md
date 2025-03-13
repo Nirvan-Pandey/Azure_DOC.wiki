@@ -30,9 +30,19 @@ A Resource Group in Microsoft Azure is a logical container that holds related re
 
 ![image](https://github.com/user-attachments/assets/a6a8f7a3-f15f-4d8e-91db-23cbb5745f19)
 
-* Verify the details and click Create
-
-
+## Step4: Verify the details and click Create
 
 ![image](https://github.com/user-attachments/assets/cb12f3a7-714b-4e3b-b57a-8c07a0339e54)
+
+![image](https://github.com/user-attachments/assets/7ae31807-47e6-4e5c-bf1e-4554b7352075)
+
+## Step5: Creation of Spoke Resource Group
+
+Similarly, we will create another Resource Group for Spoke.
+
+![image](https://github.com/user-attachments/assets/b6af3015-eb3d-4082-b3c4-60e16c778c3f)
+
+By following these steps, you can efficiently create and manage Azure Resource Groups for better cloud resource organization and security.
+
+
 
