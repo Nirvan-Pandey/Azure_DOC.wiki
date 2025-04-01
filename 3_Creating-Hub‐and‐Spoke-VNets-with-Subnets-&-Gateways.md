@@ -46,11 +46,11 @@ Keeping all default and click Next
 
 * Choose IP Range.
 
-![image](https://github.com/user-attachments/assets/b469d46a-c5df-4e72-bbfe-8f2aa821a24b)
+![image](https://github.com/user-attachments/assets/579e54c1-6a93-4fb9-8619-def52a3c7dd7)
 
  * Add a Subnet, Click on edit option
 
-![image](https://github.com/user-attachments/assets/244aa20c-f037-49e7-8415-43621ecd0586)
+![image](https://github.com/user-attachments/assets/2ea3c280-a426-45d4-8bc3-961ed0a3d732)
 
 * Editing the subnet.
 
@@ -58,17 +58,17 @@ Keeping all default and click Next
 
 Making space for Gateway subnets to be used. (10.0.0.0/24 has 256 IPs, I have used for Hub subnet 10.0.0.0/25 - Only 128 IP addresses are used)
 
-![image](https://github.com/user-attachments/assets/2168452a-d1d7-47eb-969d-2141d8b3b20c)
+![image](https://github.com/user-attachments/assets/fc305c3f-6410-4c98-88ad-d8c7bd67fde3)
 
 * Making it Public
 
 By default, the subnet is public. To make it a private subnet, you have to enable the private subnet. Click Save.
 
-![image](https://github.com/user-attachments/assets/6d37b54d-81bf-47de-9b32-5a79dff7befb)
+![image](https://github.com/user-attachments/assets/792d88ea-36e2-426f-9277-11651b70d49e)
 
-![image](https://github.com/user-attachments/assets/c583799c-391f-4748-95e0-9069f58c8073)
+![image](https://github.com/user-attachments/assets/c7c1f97c-2c0c-4989-be6c-2851a910faa6)
 
-![image](https://github.com/user-attachments/assets/d02908a2-60a3-4d03-b184-b95ca5eacbfa)
+![image](https://github.com/user-attachments/assets/040f8328-db58-41a6-be2c-6e1c1dfddddd)
 
 ### 4. Tags
 
@@ -78,20 +78,25 @@ Keeping it default and click next.
 
 ### 5. Review and create.
 
-![image](https://github.com/user-attachments/assets/8e3ce2af-73a5-455d-b092-a6463e017ac0)
+![image](https://github.com/user-attachments/assets/430fea69-1cce-4878-8469-2a4bbe383c65)
 
-![image](https://github.com/user-attachments/assets/b5a7cd8e-73e4-4432-9e1f-fb56e5723ef4)
+![image](https://github.com/user-attachments/assets/1212c0b6-e15c-46b0-9a31-d6a3c535c80a)
+
+![image](https://github.com/user-attachments/assets/f8340d3b-5e71-43a1-b1ff-88c961c5f8cd)
+
 
 ### 6. Hub Vnet and subnet is created.
 
-![image](https://github.com/user-attachments/assets/a6ad0884-fdc5-44f0-bdcd-b8512adc4060)
+![image](https://github.com/user-attachments/assets/c1f3721a-b85e-4897-8948-798312a0239f)
 
-![image](https://github.com/user-attachments/assets/31914bd1-bebf-4e87-91bd-ee4a641577ba)
+![image](https://github.com/user-attachments/assets/41ae1414-2948-4483-a1e2-6321ab68605d)
+
+![image](https://github.com/user-attachments/assets/40741dcb-8178-4690-876d-3558208834bb)
 
 
 ### 7. Creating Gateway Subnet in HUB Vnet.
 
-![image](https://github.com/user-attachments/assets/6d22392a-2f8b-4a2d-934b-78dbecb6a17a)
+![image](https://github.com/user-attachments/assets/30d3f846-7c92-4f1a-8c37-13a4f8f1324b)
 
 ![image](https://github.com/user-attachments/assets/c692c3ec-fce0-480d-afed-0bf345061d5d)
 
