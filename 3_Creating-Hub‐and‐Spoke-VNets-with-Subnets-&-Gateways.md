@@ -14,7 +14,7 @@ This guide outlines how to create:
 
 Below is the network diagram  of planned Azure Architecture.
 
-![image](https://github.com/user-attachments/assets/e5854cd7-f234-402d-9fa4-4d23390e0557)
+![image](https://github.com/user-attachments/assets/1fb3fb90-dc16-44c5-86cc-15047d6bb163)
 
 
 # 3_3: Steps to Create a Hub-and-Spoke Network
