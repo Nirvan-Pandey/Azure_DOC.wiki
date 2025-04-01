@@ -54,8 +54,6 @@ Keeping all default and click Next
 
 * Editing the subnet.
 
-![image](https://github.com/user-attachments/assets/4f7728ff-e4a1-429d-a8ba-5c01d42c936f)
-
 Making space for Gateway subnets to be used. (10.0.0.0/24 has 256 IPs, I have used for Hub subnet 10.0.0.0/25 - Only 128 IP addresses are used)
 
 ![image](https://github.com/user-attachments/assets/fc305c3f-6410-4c98-88ad-d8c7bd67fde3)
@@ -89,18 +87,15 @@ Keeping it default and click next.
 
 ![image](https://github.com/user-attachments/assets/c1f3721a-b85e-4897-8948-798312a0239f)
 
-![image](https://github.com/user-attachments/assets/41ae1414-2948-4483-a1e2-6321ab68605d)
-
-![image](https://github.com/user-attachments/assets/40741dcb-8178-4690-876d-3558208834bb)
+![image](https://github.com/user-attachments/assets/9dbfafaa-c924-4e51-a360-8a56c05eef96)
 
 
 ### 7. Creating Gateway Subnet in HUB Vnet.
 
-![image](https://github.com/user-attachments/assets/30d3f846-7c92-4f1a-8c37-13a4f8f1324b)
 
-![image](https://github.com/user-attachments/assets/c692c3ec-fce0-480d-afed-0bf345061d5d)
 
-![image](https://github.com/user-attachments/assets/e379f6d9-fcdf-453a-87fc-c72cdf1791bf)
+
+
 
 Now Hub Vnet has Hub public subnet and Gateway subnet.
 
