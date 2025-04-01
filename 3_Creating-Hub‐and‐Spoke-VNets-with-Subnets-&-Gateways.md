@@ -92,14 +92,13 @@ Keeping it default and click next.
 
 ### 7. Creating Gateway Subnet in HUB Vnet.
 
+![image](https://github.com/user-attachments/assets/cd1e7dde-ab45-4cf7-b611-af8f6f80056a)
 
-
-
-
+![image](https://github.com/user-attachments/assets/8f9e1eed-afe9-4c38-a47b-77afba47edfa)
 
 Now Hub Vnet has Hub public subnet and Gateway subnet.
 
-![image](https://github.com/user-attachments/assets/682b6dd3-ee4d-4fe4-a78c-97befcd0e506)
+![image](https://github.com/user-attachments/assets/583e1312-85fc-4d8e-ab34-88068c9b3ae1)
 
 ## 2. Create the Spoke VNet
 
@@ -107,21 +106,26 @@ Similarly, we will create Spoke Vnet and its subnets.
 
 ### 1. Creating Spoke VNet
 
-![image](https://github.com/user-attachments/assets/a745e95e-1375-412f-9067-16842e6e0448)
+![image](https://github.com/user-attachments/assets/cda80eac-7d15-4a41-96ae-991ca9fb2f87)
 
-![image](https://github.com/user-attachments/assets/4157bed3-fe96-4afa-a1a3-8e1cce630d49)
+![image](https://github.com/user-attachments/assets/2b69e2f4-04bd-41fb-9001-136fe84bec45)
 
-![image](https://github.com/user-attachments/assets/a92b803d-3425-4715-958f-6eb5157900ed)
+![image](https://github.com/user-attachments/assets/7bac071c-1a64-44de-884b-1cc373665424)
 
-![image](https://github.com/user-attachments/assets/2e6d3530-e89f-4490-9e98-4557c3faf733)
+![image](https://github.com/user-attachments/assets/2931b09b-c63a-4fc2-b672-9cfb7e837d5e)
 
-![image](https://github.com/user-attachments/assets/c877e0c4-b7e1-4559-83f3-3d78e6c50320)
+![image](https://github.com/user-attachments/assets/f156ed80-9aac-4789-9a37-cbc94f21137b)
 
-![image](https://github.com/user-attachments/assets/1afcee8f-244d-41c9-8ae9-d2b448ae5312)
+![image](https://github.com/user-attachments/assets/d5824f67-4d6e-434a-942b-ee890de9ae44)
 
-![image](https://github.com/user-attachments/assets/f376bf0d-fcc1-4565-91c9-cd5b2f5221e2)
+![image](https://github.com/user-attachments/assets/03dea197-1011-4581-920e-ee3a5009ba0b)
 
-![image](https://github.com/user-attachments/assets/879597da-c958-40e0-9979-77121c492299)
+![image](https://github.com/user-attachments/assets/8a3480c7-9a9a-4c6b-a316-3a6f868807b3)
+
+![image](https://github.com/user-attachments/assets/693add08-6924-4841-b644-eb9c564aa9e2)
+
+![image](https://github.com/user-attachments/assets/a8b528ad-2082-49bd-a7f9-b56d5e544fc8)
+
 
 ### 2. Creating Subnets
 
@@ -129,27 +133,28 @@ Similarly, we will create Spoke Vnet and its subnets.
 
 While creating VNet, it gives one default subnet which we will delete to make subnets.
 
-![image](https://github.com/user-attachments/assets/2e48cadc-1137-460a-b05b-18b4eb384c8c)
+![image](https://github.com/user-attachments/assets/9c66ed5d-4b74-4b34-98d7-767481f4fe7d)
 
 Alloting 128 IPs for this and making it private.
 
-![image](https://github.com/user-attachments/assets/fccacf84-2221-497a-b705-6a83b00a8fad)
+![image](https://github.com/user-attachments/assets/027ef133-32a8-428a-872d-66c42113a2b2)
 
 * Database Subnet
 
 Alloting 64 IPs for this and making it private.
 
-![image](https://github.com/user-attachments/assets/97b4a028-8309-4197-bd3f-63ad5ff0294b)
+![image](https://github.com/user-attachments/assets/0f90140d-1661-47a2-85b9-d4c347709283)
+
 
 * Web Subnet
 
 Keeping it Public for internet access.
 
-![image](https://github.com/user-attachments/assets/055109fd-dc90-4493-8c1d-6b15bea850b6)
+![image](https://github.com/user-attachments/assets/e1bbcb76-4f57-4a39-81f7-b2ceac523176)
 
 * All Subnets are created.
 
-![image](https://github.com/user-attachments/assets/654428ef-271f-44ee-b00e-ed9e6dda763d)
+![image](https://github.com/user-attachments/assets/9613645e-460d-4814-be3c-82ccd8fcc923)
 
 
 # 3_4: Conclusion
