@@ -283,23 +283,53 @@ Complete and create the connection.
 
 ![image](https://github.com/user-attachments/assets/74c963d9-de92-433c-9edf-d0be6456eb6d)
 
-10_11: Attach FastConnect to DRG
+# 10_11: Observation
+
+So the DRG will send the network from source(OCI VCN) to FastConnect. 
+
+FastConnect will send the network to ExpressRoute.
+
+ExpressRoute will send the network to azure Virtual Network
+
+Virtual Network gateway will send the network to its subnet  Subnet will send the network to the azure server.
+
+Now we will check in Azure ExpressRoute Details , we can see the primary and secondary IP will also be created,
+
+![image](https://github.com/user-attachments/assets/52e8f70c-9f6d-4a5c-92ea-2801641eb829)
+
+# 10_12: Attach FastConnect to DRG
+
 Go to DRG → Virtual Circuit Attachments.
 
 Confirm that the FastConnect is attached and in active state.
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/5e3e108a-ce24-40df-8039-b3888971a82f)
 
-10_12: Create Connection in Azure
-Navigate to Connections → Create Connection.
+# 10_13: Create Connection in Azure
 
-Select the Virtual Network Gateway.
+Here we have to add the route in Azure also for the end to end flow of traffic.
 
-Associate it with the ExpressRoute circuit.
+Navigate to All Services-->Virtual Network Gateway-->Select the Gateway → Create Connection.
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/41a897cc-7c5e-49a4-a74c-1b00c64fac30)
 
-10_13: Verify the Connection
+![image](https://github.com/user-attachments/assets/45806969-8333-4611-adb9-1f69b5700006)
+
+![image](https://github.com/user-attachments/assets/d1a8a513-5a16-44a7-9faa-8cdffefe224f)
+
+![image](https://github.com/user-attachments/assets/239e22c2-efc6-4c50-9ba0-1e86ae5ab1fa)
+![image](https://github.com/user-attachments/assets/57f9b00f-9ceb-4834-a3cc-1c64165509f4)
+
+![image](https://github.com/user-attachments/assets/e8cde247-9c50-496f-bd4d-e0970e9f0ffd)
+
+Review & Create
+
+![image](https://github.com/user-attachments/assets/839c83cd-c485-47e5-8118-5e17415d33d3)
+
+We can see that the connection is created and status is succeeded.
+
+# 10_14: Verify the Connection
+
 From OCI VM, ping the private IP of Azure VM.
 
 From Azure VM, ping the private IP of OCI VM.
