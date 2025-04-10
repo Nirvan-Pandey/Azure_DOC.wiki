@@ -247,22 +247,41 @@ Enter necessary details and create the resource.
 
 ![image](https://github.com/user-attachments/assets/4592aef4-b42c-493f-9482-c74b1f3bf81a)
 
-![image](https://github.com/user-attachments/assets/988a1141-239b-47c8-a924-9301242cf4a0)
+![image](https://github.com/user-attachments/assets/cc9550c3-b9c1-446d-9706-9f66b188bbff)
 
 After creation, copy the Service Key from the ExpressRoute resource.
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/0db781ec-f29a-466a-af0e-389708dd5183)
 
-10_10: Create FastConnect – OCI
+![image](https://github.com/user-attachments/assets/e0aae661-f18b-4cda-a633-7081dc21b673)
+
+# 10_10: Create FastConnect – OCI
+
+The destination of this DRG is FastConnect, so we have to go Inside DRG-->VCN Attachment-->Virtual circuit attachments. Click on Go to FastConnect. 
+
+![image](https://github.com/user-attachments/assets/df84594a-6600-4077-8a6e-c4498722302b)
+
 Navigate to FastConnect → Create Connection.
 
-Choose Partner as connection type and select Microsoft Azure ExpressRoute.
+![image](https://github.com/user-attachments/assets/ee27262e-96e0-40b5-ba5d-3ce63d338577)
+
+Create FastConnect, select connection type as FastConnect Partner and Partner as Ms Azure Express Route.
+
+![image](https://github.com/user-attachments/assets/daaf7f0b-85a3-489f-abc9-30a5223df863)
+
+![image](https://github.com/user-attachments/assets/8ce0e497-4b5c-4266-8dd5-b865197f6d54)
+
+![image](https://github.com/user-attachments/assets/cea81cc8-29b7-4926-993f-4ce1bbf1d867)
 
 Paste the Service Key copied from Azure.
 
+![image](https://github.com/user-attachments/assets/61f26574-6ce9-4402-9ff6-5ed1e4a11e9d)
+
 Complete and create the connection.
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/2b194641-2052-40d6-a879-20aad4f985f1)
+
+![image](https://github.com/user-attachments/assets/74c963d9-de92-433c-9edf-d0be6456eb6d)
 
 10_11: Attach FastConnect to DRG
 Go to DRG → Virtual Circuit Attachments.
