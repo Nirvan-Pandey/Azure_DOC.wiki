@@ -133,7 +133,7 @@ Complete disk and networking configuration, then Review + Create.
 
 ![image](https://github.com/user-attachments/assets/4cb3eeab-fc02-4b91-946d-7bc5a9a70060)
 
-# 10_5: Enable ICMP (Ping)
+# 10_6: Enable ICMP (Ping)
 
 Note : In the last we have to test the connection between OCI and Azure by pinging them , but in security list , ping is disabled by default so we have to enable it now.
 
@@ -161,19 +161,42 @@ Protocol: ICMP (Type 8)
 
 Source CIDR: Azure Virtual Network range
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/54c1b6c1-e8c1-418e-bbae-b2d79c5eae7b)
 
-10_6: Create Dynamic Routing Gateway (DRG) – OCI
+![image](https://github.com/user-attachments/assets/381d9213-29f1-43bd-b35a-74bde0fec846)
+
+# 10_7: Create Dynamic Routing Gateway (DRG) – OCI
+
 Navigate to VCN → Dynamic Routing Gateway.
 
 Click Create DRG and attach to your VCN.
 
 After creation, go to DRG → VCN Attachments and attach the required VCN.
 
-📷 Add screenshot(s) here
+![image](https://github.com/user-attachments/assets/b4d7928a-5972-4739-bd60-d816174da4e4)
 
-10_7: Create Virtual Network Gateway – Azure
+![image](https://github.com/user-attachments/assets/26d69f7d-e4ca-48c3-8789-b741b59787cb)
+
+![image](https://github.com/user-attachments/assets/8b60fb7d-e2b1-4d6e-804b-cd2f3d57a29b)
+
+The source to this Dynamic Routing Gateway(DRG) is the VCN so we have to attach the VCN from where we have to send the network. 
+
+Inside DRG-->VCN Attachment-->Create Virtual Cloud Network Attachment
+
+![image](https://github.com/user-attachments/assets/6141b1b0-451f-498d-89e2-77ca21e98305)
+
+![image](https://github.com/user-attachments/assets/77c0c5f3-32e2-4b77-b8c2-5f8936cc7f16)
+
+![image](https://github.com/user-attachments/assets/b1b3dacf-de2d-48a9-8db9-e275e8bf0e71)
+
+
+# 10_8: Create Virtual Network Gateway – Azure
+
 Go to Virtual Network Gateway → Create.
+
+![image](https://github.com/user-attachments/assets/8a3c782c-6ef8-4d13-beeb-4b3bff86fe92)
+
+![image](https://github.com/user-attachments/assets/99c0df63-6995-40c7-8db7-b75d530bc051)
 
 Select the Gateway subnet and other required fields.
 
@@ -181,11 +204,18 @@ Choose VPN or ExpressRoute as the gateway type.
 
 Click Review + Create.
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/0c5a743e-7d7d-4bb6-8ee8-51d0af38b8af)
 
-Note: This may take up to 45 minutes to deploy.
+![image](https://github.com/user-attachments/assets/4b1ef3c6-c8a9-4035-85e6-1e1106b7a25a)
 
-10_8: Configure Route Tables
+**Note: This may take up to 45 minutes to deploy.**
+
+# 10_8: Configure Route Tables
+
+Now we have to go into OCI VCN’s Subnet-->Route table
+
+Here we have to add DRG in the route rules
+
 In OCI:
 Navigate to the Subnet Route Table.
 
@@ -195,12 +225,29 @@ Destination CIDR: Azure VNet CIDR
 
 Target: DRG
 
-📷 Add screenshot here
+![image](https://github.com/user-attachments/assets/1483aac8-0493-404f-90fa-fadfb7a02b3e)
 
-10_9: Create ExpressRoute – Azure
+![image](https://github.com/user-attachments/assets/f83ae418-0bd2-474d-8267-d1e727a637ac)
+
+![image](https://github.com/user-attachments/assets/290057a3-ddb7-4161-aff2-6f7ce4ea05fc)
+
+![image](https://github.com/user-attachments/assets/534723b4-e052-4afe-a76b-d4f3b2d276ae)
+
+# 10_9: Create ExpressRoute – Azure
+
+![image](https://github.com/user-attachments/assets/7c99d0df-163a-4038-b9ec-2d8810304293)
+
 Go to ExpressRoute → Create.
 
+![image](https://github.com/user-attachments/assets/63d11309-7769-410e-975a-a9cfe6c1be48)
+
 Enter necessary details and create the resource.
+
+![image](https://github.com/user-attachments/assets/d2882324-fb94-4617-a526-961f7ed863cc)
+
+![image](https://github.com/user-attachments/assets/4592aef4-b42c-493f-9482-c74b1f3bf81a)
+
+![image](https://github.com/user-attachments/assets/988a1141-239b-47c8-a924-9301242cf4a0)
 
 After creation, copy the Service Key from the ExpressRoute resource.
 
