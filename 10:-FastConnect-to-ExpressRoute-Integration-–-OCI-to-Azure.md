@@ -1,0 +1,254 @@
+# 10_1: Introduction
+In this section, we will walk through the process of establishing private connectivity between Oracle Cloud Infrastructure (OCI) and Microsoft Azure using 
+
+FastConnect and ExpressRoute. The goal is to enable secure, low-latency communication between resources in both cloud environments.
+
+# 10_2: Proposed Architecture
+
+![image](https://github.com/user-attachments/assets/f5abe4ef-d6bf-437e-bb6b-1b37b800d959)
+
+# 10_3: Create a Compartment / Resource Group
+
+In OCI:
+Navigate to Identity & Security → Compartments.
+
+Click on Create Compartment, provide a name and description.
+
+Submit to create.
+
+![image](https://github.com/user-attachments/assets/17c97900-935f-49c8-b041-2408ec942cba)
+
+In Azure:
+
+Go to Resource Groups → Create.
+
+Enter the Resource Group Name and choose the correct Region.
+
+Click Review + Create.
+
+![image](https://github.com/user-attachments/assets/86d5a464-5082-46ac-9118-ef93a824ded1)
+
+![image](https://github.com/user-attachments/assets/ddb49ad2-a809-4dcf-b756-b0836ec914a2)
+
+# 10_4: Create Virtual Network
+
+In OCI:
+
+Go to Networking → Virtual Cloud Networks (VCN)-> Choose FastConnect2ExpressRouteCompartment-> Create VCN
+
+Click on Create VCN, enter the details and CIDR block.
+
+Proceed with default options and finish setup.
+
+![image](https://github.com/user-attachments/assets/febfafdf-474e-49fe-b17f-39c1ba7617ab)
+
+![image](https://github.com/user-attachments/assets/3d11648a-0d5e-4d99-b955-45d29714b0ff)
+
+
+In Azure:
+
+In Azure we call it as Virtual Network, Click on create and select resource group which we created above. and enter virtual network name and next.
+
+Navigate to Virtual Networks → Create.
+
+Select the previously created Resource Group.
+
+Enter VNet Name and configure the IP address space.
+
+![image](https://github.com/user-attachments/assets/cee407b5-04c1-4416-b395-42a328e04663)
+
+![image](https://github.com/user-attachments/assets/761efafa-1b5c-475c-b116-21504fffbb8a)
+
+![image](https://github.com/user-attachments/assets/03cdbcad-44a3-4cff-97be-a9576adaf346)
+
+
+Under Subnets, create:
+
+Here we can see one subnet is created but in the above diagram we can see that we have to create a Virtual Network Gateway in Azure to setup the network, 
+
+we require one more subnet. So we have to create one more dedicated subnet here
+
+One Gateway subnet for the Virtual Network Gateway.
+
+![image](https://github.com/user-attachments/assets/717e4b35-a674-4338-9bd0-ceaa96e1954a)
+
+![image](https://github.com/user-attachments/assets/1e24936a-f8b7-4f61-86ba-ac190f2dab97)
+
+Now we can see both subnets are added, click on review and create.
+
+![image](https://github.com/user-attachments/assets/5d7b4ca4-5e37-4391-847b-62551d7698e0)
+
+
+# 10_5: Create Compute Instances
+
+In OCI:
+
+Go to Compute → Instances.
+
+Click on Create Instance, choose image and shape.
+
+Configure networking and storage, then create the instance.
+
+![image](https://github.com/user-attachments/assets/911ece25-5362-4564-8c4c-b5affc7cd7b0)
+
+![image](https://github.com/user-attachments/assets/e480807f-25a0-4a51-b35f-494916793f19)
+
+![image](https://github.com/user-attachments/assets/27f19f12-1e5d-4ab1-b552-b3d9028eb26b)
+
+![image](https://github.com/user-attachments/assets/ba07e334-91a7-4ffb-bbee-438a7a972ecd)
+
+![image](https://github.com/user-attachments/assets/664c555e-77a7-411b-82c7-c64e4b2a5401)
+
+![image](https://github.com/user-attachments/assets/c32ceadf-9ee7-452a-89ab-929cacbf680b)
+
+In Azure:
+
+In Azure we call it as Virtual Machine, click on create
+
+We have to select the resource group which we created above and select other details
+
+Navigate to Virtual Machines → Create.
+
+![image](https://github.com/user-attachments/assets/fb3b2004-e6c3-447f-80ac-196c3309d613)
+
+Select the Resource Group and choose an image (e.g., Ubuntu/Windows).
+
+![image](https://github.com/user-attachments/assets/063f9f91-114e-45bf-96b7-5616e9af940f)
+
+![image](https://github.com/user-attachments/assets/caa664ae-f244-4421-aa98-b24a172a74d4)
+
+For authentication, select Password, and provide credentials.
+
+![image](https://github.com/user-attachments/assets/c0d274bf-228f-4ab3-af07-b0cd750f028a)
+
+![image](https://github.com/user-attachments/assets/ff8401d0-684f-46ab-96e5-c7beac118194)
+
+Complete disk and networking configuration, then Review + Create.
+
+![image](https://github.com/user-attachments/assets/5726dece-a88e-4801-be1b-d8494fd09ebf)
+
+![image](https://github.com/user-attachments/assets/0cfd6b5e-c6b7-4d44-8c83-b0a0e426712f)
+
+![image](https://github.com/user-attachments/assets/f54d89f9-4d10-425f-b3d2-7d8a20ca69ba)
+
+![image](https://github.com/user-attachments/assets/4cb3eeab-fc02-4b91-946d-7bc5a9a70060)
+
+# 10_5: Enable ICMP (Ping)
+
+Note : In the last we have to test the connection between OCI and Azure by pinging them , but in security list , ping is disabled by default so we have to enable it now.
+
+In OCI:
+
+Go to the subnet on which the instance in hosted in OCI and go to its security list.
+
+![image](https://github.com/user-attachments/assets/d04c1fa7-676a-4f8d-a196-8ca451975895)
+
+![image](https://github.com/user-attachments/assets/63712249-f3b2-40dd-9b74-5623cb65fe2b)
+
+![image](https://github.com/user-attachments/assets/aa85bdf2-eca1-494d-b253-9e47f94f0f09)
+
+![image](https://github.com/user-attachments/assets/15ba6d17-3b6a-4a5c-ab11-1a076334a4e4)
+
+
+In the ingress rule, we have to add type as 8 , change the IP Protocol to ICMP and enter the CIDR of Virtual network of Azure, It will be created and show as echo which means ping is enabled.
+Go to the Subnet used by the instance.
+
+Open the Security List attached to the subnet.
+
+Add an Ingress Rule:
+
+Protocol: ICMP (Type 8)
+
+Source CIDR: Azure Virtual Network range
+
+📷 Add screenshot here
+
+10_6: Create Dynamic Routing Gateway (DRG) – OCI
+Navigate to VCN → Dynamic Routing Gateway.
+
+Click Create DRG and attach to your VCN.
+
+After creation, go to DRG → VCN Attachments and attach the required VCN.
+
+📷 Add screenshot(s) here
+
+10_7: Create Virtual Network Gateway – Azure
+Go to Virtual Network Gateway → Create.
+
+Select the Gateway subnet and other required fields.
+
+Choose VPN or ExpressRoute as the gateway type.
+
+Click Review + Create.
+
+📷 Add screenshot here
+
+Note: This may take up to 45 minutes to deploy.
+
+10_8: Configure Route Tables
+In OCI:
+Navigate to the Subnet Route Table.
+
+Add a route rule:
+
+Destination CIDR: Azure VNet CIDR
+
+Target: DRG
+
+📷 Add screenshot here
+
+10_9: Create ExpressRoute – Azure
+Go to ExpressRoute → Create.
+
+Enter necessary details and create the resource.
+
+After creation, copy the Service Key from the ExpressRoute resource.
+
+📷 Add screenshot here
+
+10_10: Create FastConnect – OCI
+Navigate to FastConnect → Create Connection.
+
+Choose Partner as connection type and select Microsoft Azure ExpressRoute.
+
+Paste the Service Key copied from Azure.
+
+Complete and create the connection.
+
+📷 Add screenshot here
+
+10_11: Attach FastConnect to DRG
+Go to DRG → Virtual Circuit Attachments.
+
+Confirm that the FastConnect is attached and in active state.
+
+📷 Add screenshot here
+
+10_12: Create Connection in Azure
+Navigate to Connections → Create Connection.
+
+Select the Virtual Network Gateway.
+
+Associate it with the ExpressRoute circuit.
+
+📷 Add screenshot here
+
+10_13: Verify the Connection
+From OCI VM, ping the private IP of Azure VM.
+
+From Azure VM, ping the private IP of OCI VM.
+
+If pings fail, double-check route tables and security rules.
+
+📷 Add screenshot(s) of successful ping
+
+✅ Expected Network Flow:
+OCI VCN → DRG → FastConnect
+
+FastConnect → Azure ExpressRoute
+
+ExpressRoute → Azure Virtual Network Gateway
+
+Gateway → Azure Subnet → Azure VM
+
+
