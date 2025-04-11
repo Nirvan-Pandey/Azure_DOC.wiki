@@ -334,9 +334,12 @@ From OCI VM, ping the private IP of Azure VM.
 
 From Azure VM, ping the private IP of OCI VM.
 
+![image](https://github.com/user-attachments/assets/4e3650fd-af12-445b-b454-5d1088c64af4)
+
 If pings fail, double-check route tables and security rules.
 
-📷 Add screenshot(s) of successful ping
+
+# 10_15:Conclusion
 
 ✅ Expected Network Flow:
 OCI VCN → DRG → FastConnect
