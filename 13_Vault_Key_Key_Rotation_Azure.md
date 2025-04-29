@@ -124,6 +124,7 @@ Click Next, then Review + assign.
 You’ll now see the user listed under the Role assignments tab.
 
 🔐 Why This Is Important
+
 Even though the Key Vault creator already has access, other users or services must be explicitly granted access to 
 
 interact with the vault.
@@ -155,6 +156,7 @@ security with shorter key lengths, ideal for digital signatures and secure key g
 Click Create.
 
 ✅ Use RSA when:
+
 You need broad compatibility (RSA is more widely supported).
 
 You're working with legacy systems or protocols like TLS, S/MIME, or JWTs that often default to RSA.
@@ -162,6 +164,7 @@ You're working with legacy systems or protocols like TLS, S/MIME, or JWTs that o
 Your application performs encryption/decryption directly using Key Vault.
 
 ✅ Use EC when:
+
 You want better performance with smaller key sizes (faster operations, less bandwidth).
 
 You prioritize strong security with efficient key management (especially for mobile and IoT).
@@ -180,7 +183,7 @@ You should now see the key under the Keys section.
 
 ![image](https://github.com/user-attachments/assets/09106ecf-e5e4-40d8-ab70-740e3350501a)
 
-# 13_5: Manually Rotating a Key
+# 13_6: Manually Rotating a Key
 
 Go to Keys and select your created key.
 
@@ -216,7 +219,7 @@ Click Save.
 
 Azure will now rotate the key automatically based on your policy.
 
-# 13_7: Summary
+# 13_8: Summary
 
 🔐 Lab 13: Azure Key Vault Management
 
