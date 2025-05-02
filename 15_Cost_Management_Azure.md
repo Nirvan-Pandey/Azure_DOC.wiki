@@ -59,7 +59,7 @@ Here are some practical examples of using filters and grouping:
 * **Identify the most expensive services:** Group costs by service and sort by cost in descending order.
 * **Track the cost of a specific virtual machine:** Filter by the resource name.
 
-![image](https://github.com/user-attachments/assets/3cf7d893-cece-4c77-b88f-0f4b8e7b6fed)
+![image](https://github.com/user-attachments/assets/ee089fd1-1888-46fa-952b-27dd52f7ac6d)
 
 ![image](https://github.com/user-attachments/assets/e60c056c-d95c-4d08-8dbd-b5c7e1fd9323)
 
