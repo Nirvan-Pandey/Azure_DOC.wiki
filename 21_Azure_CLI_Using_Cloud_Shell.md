@@ -91,12 +91,12 @@ az
 ![image](https://github.com/user-attachments/assets/6098d8dd-93c1-4e39-8990-550733177475)
 
 Verify the version
+
 ```
 az --version
 ```
 
 ![image](https://github.com/user-attachments/assets/ae42b6bb-9942-4161-99f2-ef7838b7d8ef)
-
 
 ## Set Your Active Subscription
 
@@ -105,14 +105,17 @@ If you have multiple subscriptions, set a default subscription
 ```
 az account set --subscription "<Your-Subscription-ID>"
 ```
+
 # 21_5: Managing Resource Groups
 
 Resource Groups are logical containers for Azure resources.
 
 * Create a Resource Group
+
 ```
 az group create --name MyResourceGroup --location eastus
 ```
+
 ```
 az group create --name Spoke_RG --location eastus
 ```
@@ -130,12 +133,15 @@ az group list --output table
 ![image](https://github.com/user-attachments/assets/41a6a9f3-c28d-4a92-880f-8616ddc030ca)
 
 * Delete a Resource Group
-````
+
+```
 az group delete --name MyResourceGroup --yes
 ```
+
 ```
 az group delete --name Spoke_RG --yes
 ```
+
 ![image](https://github.com/user-attachments/assets/e0b18c4b-0506-459f-9924-88b701f6c0ba)
 
 ![image](https://github.com/user-attachments/assets/4d894d4c-9502-4fca-b821-9224dc5cdfd1)
@@ -147,6 +153,7 @@ az group delete --name Spoke_RG --yes
 Virtual Machines are one of the core services in Azure IaaS.
 
 * Create a Linux VM
+
 ```
 az vm create \
   --resource-group MyResourceGroup \
@@ -155,18 +162,25 @@ az vm create \
   --admin-username azureuser \
   --generate-ssh-keys
 ```
+
 * Start the VM
+
 ```
 az vm start --resource-group MyResourceGroup --name MyVM
 ```
+
 * Stop the VM
+
 ```
 az vm stop --resource-group MyResourceGroup --name MyVM
 ```
+
 * Delete the VM
+
 ```
 az vm delete --resource-group MyResourceGroup --name MyVM --yes
 ```
+
 ⚠️ Deleting a VM does not delete associated resources like disks and NICs. Clean them manually if needed.
 
 # 21_7: Storage Account Management
@@ -174,6 +188,7 @@ az vm delete --resource-group MyResourceGroup --name MyVM --yes
 Azure Storage provides scalable, secure, and durable cloud storage.
 
 * Create a Storage Account
+
 ```
 az storage account create \
   --name mystorageacct2025 \
@@ -181,15 +196,19 @@ az storage account create \
   --location eastus \
   --sku Standard_LRS
 ```
+
 * List Storage Accounts
+
 ```
 az storage account list --output table
 ```
+
 # 21_8: Azure Kubernetes Service (AKS)
 
 AKS simplifies Kubernetes management by offloading operational overhead to Azure.
 
 * Create an AKS Cluster
+
 ```
 az aks create \
   --resource-group MyResourceGroup \
@@ -198,14 +217,19 @@ az aks create \
   --enable-addons monitoring \
   --generate-ssh-keys
 ```
+
 * Get AKS Credentials
+
 ```
 az aks get-credentials --resource-group MyResourceGroup --name MyAKSCluster
 ```
+
 * Delete AKS Cluster
+
 ```
 az aks delete --resource-group MyResourceGroup --name MyAKSCluster --yes
 ```
+
 🔍 Azure CLI supports kubectl integration once AKS credentials are fetched.
 
 # 21_9: Best Practices for Azure CLI
